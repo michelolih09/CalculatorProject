@@ -8,7 +8,7 @@ Operations_3 = "Multiply"
 Operations_4 = "Divide"
 if choice not in ["Add","Subtract","Multiply","Divide"]:
    print("Wrong operation")
-#Choice of first number
+#Choice of first number test
 number1 = None
 number2 = None
 
