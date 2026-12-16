@@ -1,0 +1,1 @@
+Python Calculator Project Developed a basic calculator application using Python to perform mathematical operations, including addition, subtraction, multiplication and division. Through this project, I developed my understanding of variables, user input, conditional statements, mathematical operators and logical problem-solving.
